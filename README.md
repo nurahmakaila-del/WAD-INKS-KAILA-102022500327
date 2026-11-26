@@ -1,7 +1,6 @@
 # Sistem Operasional Laundry - Kelompok 9
 
 Tugas Pengembangan Aplikasi Website (BBK2DAB3), Studi Kasus 09.
-Dibuat dengan **PHP murni (native)** dan MySQL, tanpa framework.
 
 ## Modul C: Data Pelanggan
 
